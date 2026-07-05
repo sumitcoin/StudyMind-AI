@@ -38,33 +38,7 @@ This project demonstrates practical implementation of **Retrieval-Augmented Gene
 
 # 🏗️ Architecture
 
-```text
-                 Student
-                    │
-                    ▼
-          Select Study Folder
-                    │
-                    ▼
-        Document Parser (PDF/DOCX/PPT)
-                    │
-                    ▼
-          Intelligent Text Chunking
-                    │
-                    ▼
-          Embedding Generation
-                    │
-                    ▼
-             Vector Database
-                    │
-                    ▼
-        Semantic Similarity Search
-                    │
-                    ▼
-              Large Language Model
-                    │
-                    ▼
-     Answer + File Name + Page Number
-```
+<img src="screenshot/studyai.png" width="100%">
 
 ---
 
