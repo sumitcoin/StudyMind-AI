@@ -89,62 +89,7 @@ This project demonstrates practical implementation of **Retrieval-Augmented Gene
 
 # 📂 Project Workflow
 
-### Step 1
-
-Select the folder containing study materials.
-
-↓
-
-### Step 2
-
-StudyMind AI scans all supported documents.
-
-↓
-
-### Step 3
-
-Text is extracted and divided into meaningful chunks.
-
-↓
-
-### Step 4
-
-Embeddings are generated for each chunk.
-
-↓
-
-### Step 5
-
-Embeddings are stored in the Vector Database.
-
-↓
-
-### Step 6
-
-The student asks a question.
-
-↓
-
-### Step 7
-
-Semantic Search retrieves the most relevant chunks.
-
-↓
-
-### Step 8
-
-The LLM generates an answer using only the retrieved context.
-
-↓
-
-### Step 9
-
-StudyMind AI displays:
-
-* ✅ Answer
-* 📄 Source File
-* 📑 Page Number
-* 📌 Matching Content
+<img src="screenshot/studyai1.png" width="100%">
 
 ---
 
